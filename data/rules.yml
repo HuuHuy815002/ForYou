@@ -1,0 +1,47 @@
+version: "3.1"
+
+rules:
+- rule: Chao hoi
+  steps:
+  - intent: chao_hoi
+  - action: utter_chao_hoi
+
+- rule: Tam biet
+  steps:
+  - intent: tam_biet
+  - action: utter_tam_biet
+
+- rule: Cam on
+  steps:
+  - intent: cam_on
+  - action: utter_cam_on
+
+- rule: Gioi thieu kha nang
+  steps:
+  - intent: hoi_kha_nang
+  - action: utter_kha_nang
+
+- rule: Goi y phim theo dao dien
+  steps:
+  - intent: goi_y_phim_theo_dao_dien
+  - action: action_goi_y_phim
+
+- rule: Goi y phim theo the loai
+  steps:
+  - intent: goi_y_phim_theo_the_loai
+  - action: action_goi_y_phim
+
+- rule: Goi y phim theo tam trang
+  steps:
+  - intent: goi_y_phim_theo_tam_trang
+  - action: action_goi_y_phim
+
+- rule: Goi y phim tuong tu
+  steps:
+  - intent: goi_y_phim_tuong_tu
+  - action: action_goi_y_phim
+
+- rule: Ngoai pham vi
+  steps:
+  - intent: fallback
+  - action: utter_fallback

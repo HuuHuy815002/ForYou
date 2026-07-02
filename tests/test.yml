@@ -1,0 +1,27 @@
+version: "3.1"
+
+nlu:
+- intent: goi_y_phim_theo_tam_trang
+  examples: |
+    - tôi muốn xem anime u ám
+    - cho mình phim đen tối
+    - có phim nào rùng rợn không
+    - mình muốn phim nhẹ nhàng chữa lành
+
+- intent: goi_y_phim_tuong_tu
+  examples: |
+    - tôi thích Ponyo, gợi ý phim tương tự
+    - phim giống Perfect Blue
+    - thích Se7en thì xem gì
+
+- intent: goi_y_phim_theo_dao_dien
+  examples: |
+    - phim của Hayao Miyazaki
+    - gợi ý phim David Fincher
+    - cho mình phim của Christopher Nolan
+
+- intent: goi_y_phim_theo_the_loai
+  examples: |
+    - phim trinh thám căng thẳng
+    - gợi ý phim anime
+    - cho mình phim kinh dị

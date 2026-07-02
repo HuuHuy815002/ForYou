@@ -1,0 +1,67 @@
+version: "3.1"
+
+intents:
+  - chao_hoi
+  - tam_biet
+  - cam_on
+  - goi_y_phim_theo_dao_dien
+  - goi_y_phim_theo_the_loai
+  - goi_y_phim_tuong_tu
+  - goi_y_phim_theo_tam_trang
+  - hoi_kha_nang
+  - fallback
+
+entities:
+  - dao_dien
+  - the_loai
+  - ten_phim
+  - tam_trang
+
+slots:
+  dao_dien:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: dao_dien
+
+  the_loai:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: the_loai
+
+  ten_phim:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: ten_phim
+
+  tam_trang:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: tam_trang
+
+responses:
+  utter_chao_hoi:
+    - text: "Xin chào, mình là ForYou. Mình chuyên gợi ý anime theo đạo diễn, thể loại, tâm trạng hoặc anime tương tự."
+    - text: "ForYou đây. Bạn có thể nói tự nhiên như: 'mình thích Ponyo', 'cho mình anime u ám', hoặc 'anime của Satoshi Kon'."
+
+  utter_tam_biet:
+    - text: "Tạm biệt nhé. Chúc bạn chọn được một bộ phim thật hợp mood."
+
+  utter_cam_on:
+    - text: "Không có gì. Khi muốn đổi gu phim, cứ gọi ForYou."
+
+  utter_kha_nang:
+    - text: "ForYou gợi ý anime theo đạo diễn, thể loại, tâm trạng và anime tương tự. Mình dùng dữ liệu SQLite và thuật toán content-based recommendation để chấm điểm độ hợp gu."
+
+  utter_fallback:
+    - text: "Mình chưa hiểu rõ gu phim của bạn. Bạn thử nói kiểu: 'anime u ám', 'phim nhẹ nhàng chữa lành', 'phim giống Ponyo', hoặc 'phim của Christopher Nolan'."
+
+actions:
+  - action_goi_y_phim

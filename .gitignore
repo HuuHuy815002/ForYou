@@ -1,0 +1,22 @@
+# File sinh ra khi train, không cần đưa lên repo
+.rasa/
+models/
+.status
+.config
+events.db
+results/
+
+# Database sinh từ script
+movies.db
+
+# Python và môi trường ảo
+__pycache__/
+.venv/
+venv/
+env/
+*.py[cod]
+
+# Cấu hình cá nhân
+.env
+.vscode/
+.idea/

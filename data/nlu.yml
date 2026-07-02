@@ -1,0 +1,134 @@
+version: "3.1"
+
+nlu:
+- intent: chao_hoi
+  examples: |
+    - xin chào
+    - chào bạn
+    - hello
+    - hi
+    - hey
+    - chào ForYou
+    - bot ơi
+    - mình muốn xem phim
+    - tôi muốn tìm phim
+
+- intent: tam_biet
+  examples: |
+    - tạm biệt
+    - bye
+    - hẹn gặp lại
+    - thôi mình đi đây
+    - dừng lại
+    - kết thúc
+
+- intent: cam_on
+  examples: |
+    - cảm ơn
+    - thanks
+    - thank you
+    - hay quá cảm ơn
+    - mình cảm ơn nhé
+    - ok cảm ơn bạn
+
+- intent: hoi_kha_nang
+  examples: |
+    - bạn làm được gì
+    - ForYou có thể giúp gì
+    - hệ thống này gợi ý phim như thế nào
+    - bạn có gợi ý phim theo sở thích không
+    - project này có phần AI nào
+    - thuật toán gợi ý phim hoạt động ra sao
+
+- intent: goi_y_phim_theo_dao_dien
+  examples: |
+    - gợi ý phim của [Hayao Miyazaki](dao_dien)
+    - gợi ý anime của [Hayao Miyazaki](dao_dien)
+    - tôi muốn xem phim của [Makoto Shinkai](dao_dien)
+    - tôi muốn xem anime của [Makoto Shinkai](dao_dien)
+    - có phim nào hay của [Christopher Nolan](dao_dien) không
+    - cho mình vài phim của [Satoshi Kon](dao_dien)
+    - cho mình vài anime của [Satoshi Kon](dao_dien)
+    - phim của [Mamoru Hosoda](dao_dien) có gì hay
+    - mình thích đạo diễn [David Fincher](dao_dien)
+    - phim do [Denis Villeneuve](dao_dien) làm
+    - tìm phim theo tác giả [Nolan](dao_dien)
+    - gợi ý phim theo đạo diễn [Bong Joon-ho](dao_dien)
+    - có phim nào của [Park Chan-wook](dao_dien) không
+    - mình muốn phim của [Ari Aster](dao_dien)
+    - phim của [Stanley Kubrick](dao_dien)
+    - anime của [Mamoru Hosoda](dao_dien)
+    - anime của [Miyazaki Hayao](dao_dien)
+    - anime của [Shinkai Makoto](dao_dien)
+
+- intent: goi_y_phim_theo_the_loai
+  examples: |
+    - gợi ý phim [hoạt hình](the_loai)
+    - tôi muốn xem phim [lãng mạn](the_loai)
+    - có phim [phiêu lưu](the_loai) nào hay không
+    - cho mình phim [gia đình](the_loai)
+    - mình thích phim [viễn tưởng](the_loai)
+    - tôi muốn xem phim [tâm lý](the_loai)
+    - phim [hài](the_loai) nhẹ nhàng để xem
+    - tìm phim [anime](the_loai)
+    - gợi ý phim [kỳ ảo](the_loai)
+    - có phim [hành động](the_loai) nào đáng xem không
+    - mình muốn xem phim [kinh dị](the_loai)
+    - gợi ý phim [trinh thám](the_loai)
+    - cho mình phim [tội phạm](the_loai)
+    - phim [giật gân](the_loai) căng thẳng
+    - anime [kinh dị](the_loai) u ám
+    - gợi ý anime [hành động](the_loai)
+    - gợi ý anime [phiêu lưu](the_loai)
+    - gợi ý anime [đời thường](the_loai)
+    - gợi ý anime [trinh thám](the_loai)
+    - gợi ý anime [viễn tưởng](the_loai)
+
+- intent: goi_y_phim_theo_tam_trang
+  examples: |
+    - tôi muốn xem phim [nhẹ nhàng](tam_trang)
+    - hôm nay mình muốn phim [ấm áp](tam_trang)
+    - gợi ý phim [chill](tam_trang)
+    - có phim nào [vui vẻ](tam_trang) không
+    - tôi muốn phim [buồn](tam_trang) nhưng đẹp
+    - phim nào [sâu lắng](tam_trang) một chút
+    - mình cần phim [thư giãn](tam_trang)
+    - có phim [dễ thương](tam_trang) như Ghibli không
+    - tôi muốn phim [lãng mạn](tam_trang) nhẹ
+    - phim [căng thẳng](tam_trang) và hack não
+    - tôi muốn xem anime [u ám](tam_trang)
+    - cho mình phim [đen tối](tam_trang)
+    - có phim nào [rùng rợn](tam_trang) không
+    - mình muốn xem phim [ảm đạm](tam_trang)
+    - phim tâm lý [nặng đô](tam_trang)
+    - tôi muốn một bộ phim [u ám](tam_trang) và khó chịu
+    - anime [u ám](tam_trang) giống Perfect Blue
+
+- intent: goi_y_phim_tuong_tu
+  examples: |
+    - tôi thích [Ponyo](ten_phim), gợi ý phim tương tự
+    - phim nào giống [Ponyo](ten_phim) cô bé người cá
+    - nếu thích [Ponyo](ten_phim) thì nên xem phim gì
+    - tôi thích [Dịch vụ chuyển phát Kiki](ten_phim)
+    - có phim nào nhẹ nhàng như [Kiki's Delivery Service](ten_phim) không
+    - phim giống [My Neighbor Totoro](ten_phim)
+    - mình vừa xem [Spirited Away](ten_phim), gợi ý tiếp đi
+    - phim nào có vibe như [Your Name](ten_phim)
+    - tôi thích [Weathering With You](ten_phim)
+    - phim nào tương tự [The Garden of Words](ten_phim)
+    - nếu mình mê [Interstellar](ten_phim) thì xem gì tiếp
+    - gợi ý phim giống [Inception](ten_phim)
+    - tôi thích phim nhẹ nhàng như [Ponyo](ten_phim)
+    - thích [Howl's Moving Castle](ten_phim) thì xem gì
+    - mình thích [Perfect Blue](ten_phim), có phim nào u ám tương tự không
+    - phim giống [Akira](ten_phim)
+    - tôi thích [Se7en](ten_phim), gợi ý phim đen tối
+    - có phim nào giống [Blade Runner 2049](ten_phim)
+
+- intent: fallback
+  examples: |
+    - thời tiết hôm nay thế nào
+    - viết code giúp tôi
+    - 1 cộng 1 bằng mấy
+    - đặt đồ ăn
+    - nghe nhạc đi

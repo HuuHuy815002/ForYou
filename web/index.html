@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ForYou - Movie Recommender</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="sidebar">
+      <div>
+        <p class="eyebrow">Trợ lý gợi ý anime</p>
+        <h1>ForYou</h1>
+        <p class="summary">ForYou lắng nghe gu anime của bạn rồi chọn anime theo đạo diễn, thể loại, tâm trạng và độ tương tự.</p>
+      </div>
+
+      <div class="browse-panels" aria-label="Bộ lọc anime">
+        <section class="browse-panel">
+          <button class="panel-toggle" type="button">Đạo diễn</button>
+          <div class="panel-options">
+            <button data-prompt="gợi ý anime của Hayao Miyazaki">Miyazaki Hayao</button>
+            <button data-prompt="gợi ý anime của Makoto Shinkai">Shinkai Makoto</button>
+            <button data-prompt="gợi ý anime của Satoshi Kon">Satoshi Kon</button>
+            <button data-prompt="gợi ý anime của Mamoru Hosoda">Hosoda Mamoru</button>
+          </div>
+        </section>
+
+        <section class="browse-panel">
+          <button class="panel-toggle" type="button">Thể loại</button>
+          <div class="panel-options grid-options">
+            <button data-prompt="gợi ý anime hành động">Hành động</button>
+            <button data-prompt="gợi ý anime phiêu lưu">Phiêu lưu</button>
+            <button data-prompt="gợi ý anime kỳ ảo">Kỳ ảo</button>
+            <button data-prompt="gợi ý anime lãng mạn">Lãng mạn</button>
+            <button data-prompt="gợi ý anime tâm lý">Tâm lý</button>
+            <button data-prompt="gợi ý anime viễn tưởng">Viễn tưởng</button>
+            <button data-prompt="gợi ý anime kinh dị">Kinh dị</button>
+            <button data-prompt="gợi ý anime trinh thám">Trinh thám</button>
+            <button data-prompt="gợi ý anime gia đình">Gia đình</button>
+            <button data-prompt="gợi ý anime đời thường">Đời thường</button>
+          </div>
+        </section>
+
+        <section class="browse-panel">
+          <button class="panel-toggle" type="button">Tâm trạng</button>
+          <div class="panel-options">
+            <button data-prompt="tôi muốn xem anime u ám">U ám</button>
+            <button data-prompt="tôi muốn xem anime căng thẳng hack não">Căng thẳng</button>
+            <button data-prompt="tôi muốn xem anime sâu lắng">Sâu lắng</button>
+            <button data-prompt="tôi muốn xem anime buồn">Buồn</button>
+            <button data-prompt="tôi muốn xem anime ấm áp">Ấm áp</button>
+          </div>
+        </section>
+
+        <section class="browse-panel">
+          <button class="panel-toggle" type="button">Anime tiêu biểu</button>
+          <div class="panel-options">
+            <button data-prompt="tôi thích Perfect Blue, gợi ý anime tương tự">Perfect Blue</button>
+            <button data-prompt="tôi thích Akira, gợi ý anime tương tự">Akira</button>
+            <button data-prompt="tôi thích Your Name, gợi ý anime tương tự">Your Name</button>
+            <button data-prompt="tôi thích Spirited Away, gợi ý anime tương tự">Spirited Away</button>
+          </div>
+        </section>
+      </div>
+
+      <div class="note">
+        <strong>ForYou hiểu gì?</strong>
+        <span>Bạn có thể nói tự nhiên: muốn xem anime u ám, anime lãng mạn, anime giống Akira, hoặc anime theo đạo diễn.</span>
+      </div>
+    </section>
+
+    <section class="chat-panel" aria-label="ForYou chat">
+      <div class="chat-header">
+        <div>
+          <h2>Trò chuyện với ForYou</h2>
+          <p>Hỏi theo anime bạn thích, thể loại, đạo diễn hoặc tâm trạng.</p>
+        </div>
+        <span id="status" class="status">offline</span>
+      </div>
+
+      <div id="messages" class="messages">
+        <div class="message bot">
+          <div class="bubble">Xin chào, mình là ForYou. Hôm nay bạn muốn xem anime theo gu nào?</div>
+        </div>
+      </div>
+
+      <form id="chat-form" class="composer">
+        <input id="message-input" type="text" autocomplete="off" placeholder="Ví dụ: tôi muốn xem anime u ám">
+        <button type="submit">Gửi</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

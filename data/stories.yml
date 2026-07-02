@@ -1,0 +1,26 @@
+version: "3.1"
+
+stories:
+- story: nguoi dung hoi phim tuong tu
+  steps:
+  - intent: chao_hoi
+  - action: utter_chao_hoi
+  - intent: goi_y_phim_tuong_tu
+  - action: action_goi_y_phim
+
+- story: nguoi dung hoi theo dao dien
+  steps:
+  - intent: goi_y_phim_theo_dao_dien
+  - action: action_goi_y_phim
+  - intent: cam_on
+  - action: utter_cam_on
+
+- story: nguoi dung hoi theo the loai
+  steps:
+  - intent: goi_y_phim_theo_the_loai
+  - action: action_goi_y_phim
+
+- story: nguoi dung hoi theo tam trang
+  steps:
+  - intent: goi_y_phim_theo_tam_trang
+  - action: action_goi_y_phim
