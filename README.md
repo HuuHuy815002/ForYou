@@ -4,13 +4,14 @@ ForYou là hệ thống gợi ý anime cho báo cáo môn Trí tuệ nhân tạo
 
 ## Điểm chính
 
-- Hiểu câu hỏi tự nhiên bằng tiếng Việt.
+- Hiểu câu hỏi tự nhiên bằng tiếng Việt sử dụng Rasa NLU (DIETClassifier).
 - Gợi ý anime theo đạo diễn, thể loại, tâm trạng và anime tương tự.
 - Lưu dữ liệu anime bằng SQLite trong `movies.db`.
-- Xếp hạng anime bằng thuật toán content-based recommendation.
+- Lõi Recommendation Engine sử dụng **TF-IDF Vectorization** và **Cosine Similarity** (Machine Learning) để tìm các phim có ngữ nghĩa gần với yêu cầu nhất.
 - Có giao diện web tại thư mục `web`.
 
 ## Chạy nhanh
+.venv\Scripts\activate  
 
 Mở 3 terminal PowerShell.
 
@@ -38,6 +39,13 @@ Sau đó mở trình duyệt:
 
 ```text
 http://localhost:8080
+```
+
+## Đánh giá hệ thống AI (Evaluation)
+Để kiểm tra độ chính xác (Precision, Recall, NDCG) của thuật toán TF-IDF, chạy lệnh sau:
+```powershell
+$env:PYTHONUTF8="1"
+.\.venv\Scripts\python -m actions.evaluate
 ```
 
 ## Tạo lại database anime
